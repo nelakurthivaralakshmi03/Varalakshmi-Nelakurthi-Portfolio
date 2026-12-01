@@ -126,12 +126,10 @@ section.tint { background: var(--surface); border-top: 1px solid var(--line); bo
 .project { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 16px; }
 .project:hover { box-shadow: 0 12px 28px rgba(111,130,224,.12); }
 .project .icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-family: var(--font-display); font-size: 1.1rem; }
-.project:nth-child(1) .icon { background: var(--sky); color: var(--sky-ink); }
-.project:nth-child(2) .icon { background: var(--peach); color: var(--peach-ink); }
-.project:nth-child(4) .icon { background: var(--accent-soft); color: var(--accent); }
-.project:nth-child(5) .icon { background: var(--sky); color: var(--sky-ink); }
-.project:nth-child(6) .icon { background: var(--peach); color: var(--peach-ink); }
-.project:nth-child(3) .icon { background: var(--mint); color: var(--mint-ink); }
+.project:nth-child(4n+1) .icon { background: var(--sky); color: var(--sky-ink); }
+.project:nth-child(4n+2) .icon { background: var(--peach); color: var(--peach-ink); }
+.project:nth-child(4n+3) .icon { background: var(--mint); color: var(--mint-ink); }
+.project:nth-child(4n+4) .icon { background: var(--accent-soft); color: var(--accent); }
 .project h3 { font-size: 1.3rem; }
 .project p { color: var(--muted); }
 .project .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 18px; padding-top: 6px; font-weight: 600; }
@@ -249,8 +247,9 @@ footer { padding: 28px 0 40px; text-align: center; color: var(--muted); font-siz
         <div class="skill-box"><h3>Computer vision</h3><div class="tags"><span class="tag">OpenCV</span><span class="tag">YOLOv8</span><span class="tag">MediaPipe</span></div></div>
         <div class="skill-box"><h3>Generative AI &amp; LLMs</h3><div class="tags"><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">Groq API</span><span class="tag">Sentence-Transformers</span><span class="tag">FAISS</span><span class="tag">Qwen 7B</span></div></div>
         <div class="skill-box"><h3>Backend &amp; APIs</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">REST APIs</span><span class="tag">RabbitMQ</span><span class="tag">Streamlit</span></div></div>
-        <div class="skill-box"><h3>Databases</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">DBMS</span></div></div>
-        <div class="skill-box"><h3>Cloud &amp; developer tools</h3><div class="tags"><span class="tag">AWS S3</span><span class="tag">RunPod</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></div></div>
+        <div class="skill-box"><h3>APIs &amp; security</h3><div class="tags"><span class="tag">Gmail API</span><span class="tag">Telegram Bot API</span><span class="tag">OAuth 2.0</span><span class="tag">Fernet Encryption</span></div></div>
+        <div class="skill-box"><h3>Databases</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">DBMS</span></div></div>
+        <div class="skill-box"><h3>Cloud &amp; developer tools</h3><div class="tags"><span class="tag">AWS S3</span><span class="tag">RunPod</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Docker</span><span class="tag">pytest</span></div></div>
         <div class="skill-box"><h3>Languages &amp; web</h3><div class="tags"><span class="tag">Python</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
       </div>
     </div>
@@ -292,6 +291,13 @@ footer { padding: 28px 0 40px; text-align: center; color: var(--muted); font-siz
     <div class="wrap">
       <div class="sec-head"><div class="bar"></div><h2>Projects</h2><p>Personal and academic projects that put LLMs and retrieval to work.</p></div>
       <div class="projects">
+        <article class="project">
+          <div class="icon" aria-hidden="true">G</div>
+          <h3>Placement Alerts: Gmail Monitor &amp; Telegram Notifier</h3>
+          <p>An AI alert service that reads a student's Gmail (read-only), uses a Groq-hosted LLM to spot placement and internship emails, and sends short summaries to Telegram. Built with privacy in mind: encrypted tokens and no email content stored.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Groq LLM</span><span class="tag">Gmail API</span><span class="tag">Telegram Bot API</span><span class="tag">SQLite</span><span class="tag">Docker</span></div>
+          <div class="links"><a href="https://github.com/nelakurthivaralakshmi03">GitHub repository →</a></div>
+        </article>
         <article class="project">
           <div class="icon" aria-hidden="true">Q</div>
           <h3>Adaptive Student Learning Assistant</h3>
